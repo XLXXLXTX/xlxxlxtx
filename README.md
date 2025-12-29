@@ -5,7 +5,7 @@
 ---
 
 ### 👨‍💻 About Me
-Computer Scientist from the University of Zaragoza, focused in Software Development. Also deeply interested in homelabing and automations.
+Computer Scientist from the University of Zaragoza, focused in Software Development. Deeply interested in homelabbing and automation, where I enjoy tinkering with new tools and exploring different setups just for the sake of learnings.
 
 
 [![SkillIcons](https://skillicons.dev/icons?i=java,python,js,typescript,bash,nodejs,express,react,astro,tailwind,spring,hibernate,mysql,mongodb,postgresql,sqlite,redis,git,github,vscode,idea,docker,linux,postman)](https://jpardos.is-a.dev)<br/>
