@@ -5,10 +5,10 @@
 ---
 
 ### 👨‍💻 About Me
-Computer Scientist from the University of Zaragoza, focused in Software Development. Deeply interested in homelabbing and automation, where I enjoy tinkering with new tools and exploring different setups just for the sake of learnings.
+Computer Scientist with a Software Development background, currently focused on **AI and Data**. Deeply interested in homelabbing and automation, where I enjoy tinkering with new tools and exploring different setups for the sake of learning.
 
 
-[![SkillIcons](https://skillicons.dev/icons?i=java,python,js,typescript,bash,nodejs,express,react,astro,tailwind,spring,hibernate,mysql,mongodb,postgresql,sqlite,redis,git,github,vscode,idea,docker,linux,postman)](https://jpardos.is-a.dev)<br/>
+[![SkillIcons](https://skillicons.dev/icons?i=java,python,js,typescript,bash,nodejs,express,react,astro,tailwind,spring,hibernate,mysql,mongodb,postgresql,sqlite,redis,git,github,vscode,idea,docker,linux,postman,aws,terraform)](https://jpardos.is-a.dev)<br/>
 
 ### 📬 Let's Connect!
 <div id="badges">
